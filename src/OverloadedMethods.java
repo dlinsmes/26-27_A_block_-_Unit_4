@@ -32,6 +32,11 @@ public class OverloadedMethods {
         //-substring(int a) - returns a string defined by the starting
         //index a and ending at the end of the string
 
+        System.out.println(word.substring(2));
+
+
+        //-length() - returns an int representing how many
+        // characters are in the string, no parameters
 
         //-indexOf(String s) - return an int representing the first index
         //where s appears in the word
@@ -47,10 +52,7 @@ public class OverloadedMethods {
         for(String s: words)
             System.out.println(s);
 
-        //-length() - returns an int representing how many
-        // characters are in the string, no parameters
 
-        System.out.println(word.substring(2));
 
 
         //the quantity and data type of passed values (arguments)
