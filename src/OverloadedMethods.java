@@ -53,8 +53,6 @@ public class OverloadedMethods {
             System.out.println(s);
 
 
-
-
         //the quantity and data type of passed values (arguments)
         //needs to match how the method was defined
         System.out.println( max(20, 58) +  " is bigger");
@@ -68,7 +66,7 @@ public class OverloadedMethods {
     //write a method that calculates how many times a letter
     //appears in a word
     //return type int bc we're counting how many times
-    //two params: 1 string for the word, another string for the letter
+    //two params: one string for the word, another string for the letter
     public static int howManyLetters(String word, String letter) {
 
         int count = 0;
